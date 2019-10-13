@@ -1,5 +1,5 @@
 
-[](/images/fuxa-editor.png)
+[](images/fuxa-editor.png)
 
 Welcome to the FUXA wiki!
 
