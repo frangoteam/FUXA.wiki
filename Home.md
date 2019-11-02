@@ -1,5 +1,3 @@
-[](images/fuxa-editor.png)
-
 ## Welcome to the FUXA wiki!
 
 FUXA is a powerful **web-based** software to rapidly build and deploy scalable SCADA, HMI, Dashboard or IIoT systems. With FUXA you can create modern process visualizations with individual designs for your machines and real-time data display, as well as control instrument of automated industrial plants.
