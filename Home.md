@@ -8,6 +8,10 @@ FUXA supports commonly used communication standards such as Siemens S7 protocol 
 
 The software model of FUXA is based on a Node.js runtime that you point a web browser at to access the editor to create your app (SCADA/HMI/Dashboard) and as client you can run your visualizations.
 
+## User Interface
+
+FUXA is composed from two differents views: FUXA-editor to edit the project and FUXA-view to show the product of your visualization project.
+
 ![](images/fuxa-home.png)
 
 ## Features
