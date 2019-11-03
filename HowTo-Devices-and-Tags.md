@@ -1,1 +1,2 @@
-To add your Device and Tags go to Edit Devices by editor
+To add your Device and Tags going to **Edit Devices** in editor.
+![](images/fuxa-device.gif)
