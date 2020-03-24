@@ -14,10 +14,10 @@ in this array your shapes data, the shape object has the following attributes:
 var shapes = [{ name: 'diamond', 
                 ico: 'assets/lib/svgeditor/shapes/img/shape-diamond.svg', 
                 content:[{ id: '', 
-                        type: 'path', 
-                        attr: { d: 'M 20 0 L 40 20 L 20 40 L 0 20 Z' }
-                    }]
-		    },...]
+                            type: 'path', 
+                            attr: { d: 'M 20 0 L 40 20 L 20 40 L 0 20 Z' }
+                        }]
+		        },...]
 
 // 'name': is unique for shape type
 // 'ico': path icon displayed in editor menu
