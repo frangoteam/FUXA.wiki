@@ -9,14 +9,14 @@ var typeId = 'shapes';  // used to identify shapes type, 'shapes' is binded with
 
 ```
 
-add in this array your shapes data, the shape object has the following attributes:
+in this array your shapes data, the shape object has the following attributes:
 ```
 var shapes = [{ name: 'diamond', 
                 ico: 'assets/lib/svgeditor/shapes/img/shape-diamond.svg', 
                 content:[{ id: '', 
-                    type: 'path', 
-                    attr: { d: 'M 20 0 L 40 20 L 20 40 L 0 20 Z' }
-                }]
+                        type: 'path', 
+                        attr: { d: 'M 20 0 L 40 20 L 20 40 L 0 20 Z' }
+                    }]
 		    },...]
 
 // 'name': is unique for shape type
@@ -28,7 +28,7 @@ var shapes = [{ name: 'diamond',
 
 ```
 
-To design my shapes I used the Inkscape application. You can see with XML Editor the elements and nodes attribute to add in type and attr.
+To design my shapes I used the Inkscape application. You can see with XML Editor the elements and nodes attribute to add in 'type' and 'attr'.
 
 ###!You have to leave the rest of file content
 
