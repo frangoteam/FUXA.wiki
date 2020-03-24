@@ -17,7 +17,7 @@ var shapes = [{ name: 'diamond',
                             type: 'path', 
                             attr: { d: 'M 20 0 L 40 20 L 20 40 L 0 20 Z' }
                         }]
-		        },...]
+		},...]
 
 // 'name': is unique for shape type
 // 'ico': path icon displayed in editor menu
@@ -30,7 +30,7 @@ var shapes = [{ name: 'diamond',
 
 To design my shapes I used the Inkscape application. You can see with XML Editor the elements and nodes attribute to add in 'type' and 'attr'.
 
-###!You have to leave the rest of file content
+**!You have to leave the rest of file content**
 
 If you have created a new javascript shapes file, you have to add to loader too, 
 then add to ‘shapesLoader.js’ your file name that will be loaded dynamically (don’t remove ‘shapesLoader.js’)
