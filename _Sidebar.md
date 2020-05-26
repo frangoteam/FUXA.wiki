@@ -5,3 +5,4 @@
 * [HowTo Chart Control](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
 * [HowTo View Layout](https://github.com/frangoteam/FUXA/wiki/HowTo-View-Layout)
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
+* [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
