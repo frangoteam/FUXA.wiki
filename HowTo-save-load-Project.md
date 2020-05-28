@@ -1,5 +1,6 @@
 ### Create a project
 You can create a new project, the current project will be overwritten with the new void project (that have only a void MainView).
+
 ![](images/fuxa-projects.gif)
 
 ### Save the project
