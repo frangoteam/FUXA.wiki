@@ -1,4 +1,3 @@
-## FUXA Settings
 Server settings are located in 'server\_appdata\settings.js' file. You have to restart the server after the your change.
 
 ### Authentication
