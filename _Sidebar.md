@@ -7,3 +7,4 @@
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
 * [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
 * [HowTo save/load Project](https://github.com/frangoteam/FUXA/wiki/HowTo-save-load-Project)
+* [Settings](https://github.com/frangoteam/FUXA/wiki/Settings)
