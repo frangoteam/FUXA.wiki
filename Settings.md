@@ -1,4 +1,4 @@
-Server settings are located in 'server\_appdata\settings.js' file. You have to restart the server after the your change.
+Server settings are located in 'server\\_appdata\settings.js' file. You have to restart the server after the your change.
 
 ### Authentication
 To enable and config the authentication:
