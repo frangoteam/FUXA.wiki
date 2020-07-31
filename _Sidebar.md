@@ -4,6 +4,7 @@
 * [HowTo bind Controls](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
 * [HowTo Chart Control](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
 * [HowTo View Layout](https://github.com/frangoteam/FUXA/wiki/HowTo-View-Layout)
+* [HowTo config Alarms](https://github.com/frangoteam/FUXA/wiki/HowTo-setup-Alarms)
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
 * [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
 * [HowTo save/load Project](https://github.com/frangoteam/FUXA/wiki/HowTo-save-load-Project)
