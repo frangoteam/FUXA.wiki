@@ -1,6 +1,6 @@
 
 To add your Device and Tags going to **Connections** in editor.
-![](images/connections.png)
+![](images/setup-connections.png)
 
 ![](images/fuxa-device.gif)
 
