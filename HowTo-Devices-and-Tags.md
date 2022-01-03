@@ -3,7 +3,8 @@ To add your Device and Tags going to **Connections** in editor.
 
 ![](images/setup-connections.png)
 
+Add and connect a OPCUA device.
 ![](images/fuxa-device.gif)
 
-To add OPC UA Tags you have to connect the Device.
+To add OPCUA Tags the device have to be connected.
 ![](images/fuxa-device2.gif)
