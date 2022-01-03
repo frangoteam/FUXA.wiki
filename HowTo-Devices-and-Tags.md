@@ -7,4 +7,4 @@ Add and connect a OPCUA device.
 ![](images/fuxa-device.gif)
 
 To add OPCUA Tags the device have to be connected.
-![](images/fuxa-device2.gif)
+![](images/fuxa-opcuatag.gif)
