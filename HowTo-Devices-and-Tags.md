@@ -11,3 +11,6 @@ To add OPCUA Tags the device have to be connected.
 
 To add a **Modbus** connection you have to install the driver in **Plugins**
 ![](images/fuxa-modbus.gif)
+
+Add a **MQTT** connection and a topic subscription
+![](images/fuxa-mqtt.gif)
