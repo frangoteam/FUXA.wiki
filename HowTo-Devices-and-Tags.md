@@ -14,3 +14,6 @@ To add a **Modbus** connection you have to install the driver in **Plugins**
 
 Add a **MQTT** connection and a topic subscription
 ![](images/fuxa-mqtt.gif)
+
+Add a **WebAPI** connection and a Tag of the JSON result
+![](images/fuxa-webapi.gif)
