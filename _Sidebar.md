@@ -1,4 +1,5 @@
 * [Home](https://github.com/frangoteam/FUXA/wiki/Home)
+* [Getting Started](https://github.com/frangoteam/FUXA/wiki/Getting-Started)
 * [Installing and Running](https://github.com/frangoteam/FUXA/wiki/Installing-and-Running)
 * [HowTo Devices and Tags](https://github.com/frangoteam/FUXA/wiki/HowTo-Devices-and-Tags)
 * [HowTo bind Controls](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
