@@ -27,7 +27,9 @@ We will create a View and add the most popular widgets. See the instructions bel
 ### Step 2.2 Bind Controls to View
 [**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
 ### Step 2.3 Bind Shapes to View
-[**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Shapes)
+[**HowTo bind Shapes**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Shapes)
+### Step 2.4 Bind Chart Control to View
+[**HowTo bind Shapes**](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
 
 ## Step 3. Configure Alarms
 
