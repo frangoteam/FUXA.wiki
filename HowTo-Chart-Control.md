@@ -1,5 +1,5 @@
-To add a Chart Control first define the diagram with line to bind it, going to **Charts settings** in editor.
+To add a **Chart** Control to a View:: going in editor and select the View.
 ![](images/fuxa-chart.gif)
 
-Than add a Chart Control and bind to the defined diagramm.
-![](images/fuxa-chart2.gif)
+In **Line charts** you can define your diagrams to be attached to the chart controls.
+![](images/setup-charts.png)
