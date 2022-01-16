@@ -24,6 +24,10 @@ We will create a View and add the most popular widgets. See the instructions bel
 
 ### Step 2.1 Create Empty View
 [**HowTo create View**](https://github.com/frangoteam/FUXA/wiki/HowTo-View)
+### Step 2.2 Bind Controls to View
+[**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
+### Step 2.3 Bind Shapes to View
+[**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Shapes)
 
 ## Step 3. Configure Alarms
 
