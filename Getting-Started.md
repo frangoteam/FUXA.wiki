@@ -31,8 +31,12 @@ We will create a View and add the most popular widgets. See the instructions bel
 ### Step 2.4 Bind Chart Control to View
 [**HowTo chart Control**](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
 
-## Step 3. Configure Alarms
+## Step 3. Configure UI Layout
+[**HowTo UI Layout**](https://github.com/frangoteam/FUXA/wiki/HowTo-UI-Alarms)
 
-## Step 4. Activate and create customer user
+## Step 4. Configure Alarms
+[**HowTo setup Alarms**](https://github.com/frangoteam/FUXA/wiki/HowTo-setup-Alarms)
+
+## Step 5. Activate and create customer user
 
 ## Tips and tricks
