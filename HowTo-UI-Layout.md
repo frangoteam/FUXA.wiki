@@ -9,10 +9,15 @@ In **General** tab you can define:
     - ![](images/fuxa-layout-input.gif)
 
 - **Show Navigation**, setting to Show and Hide the Header bar and the navigation Menu
-- You can Hide the development button to switch between Edit and Home.
+- Hide the development button to switch between Edit and Home.
 
   ![](images/fuxa-layout.png)
 
-In **Navigation Side Menu** tab you can define:
 
-![](images/fuxa-layout2.gif)
+In **Navigation Side Menu** tab you can define the Menu items and diifferent style attributes.
+
+![](images/fuxa-layout2.png)
+
+In **Header Navigation Bar** tab you can define if and how to show the Alarms notification items, and diifferent style attributes.
+
+![](images/fuxa-layout3.png)
