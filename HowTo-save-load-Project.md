@@ -1,7 +1,7 @@
 ### Create a project
 You can create a new project, the current project will be overwritten with the new void project (that have only a void MainView).
 
-![](images/fuxa-project.gif)
+![](images/fuxa-project.png)
 
 ### Save the project
 The project will be automatically saved in an internal database after every change of settings (dialogs confirmation) like editings 'Device', 'Tag', 'Charts',....

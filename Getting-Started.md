@@ -22,17 +22,17 @@ You may find configuration guide by here [**HowTo Devices and Tags**](https://gi
 ## Step 2. Create Visualization
 We will create a View and add the most popular widgets. See the instructions below.
 
-### Step 2.1 Create Empty View
-[**HowTo create View**](https://github.com/frangoteam/FUXA/wiki/HowTo-View)
-### Step 2.2 Bind Controls to View
-[**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
-### Step 2.3 Bind Shapes to View
-[**HowTo bind Shapes**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Shapes)
-### Step 2.4 Bind Chart Control to View
-[**HowTo chart Control**](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
+   ### Step 2.1 Create Empty View
+   [**HowTo create View**](https://github.com/frangoteam/FUXA/wiki/HowTo-View)
+   ### Step 2.2 Bind Controls to View
+   [**HowTo bind Controls**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Controls)
+   ### Step 2.3 Bind Shapes to View
+   [**HowTo bind Shapes**](https://github.com/frangoteam/FUXA/wiki/HowTo-bind-Shapes)
+   ### Step 2.4 Bind Chart Control to View
+   [**HowTo chart Control**](https://github.com/frangoteam/FUXA/wiki/HowTo-Chart-Control)
 
 ## Step 3. Configure UI Layout
-[**HowTo UI Layout**](https://github.com/frangoteam/FUXA/wiki/HowTo-UI-Alarms)
+[**HowTo UI Layout**](https://github.com/frangoteam/FUXA/wiki/HowTo-UI-Layout)
 
 ## Step 4. Configure Alarms
 [**HowTo setup Alarms**](https://github.com/frangoteam/FUXA/wiki/HowTo-setup-Alarms)
