@@ -9,6 +9,6 @@
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
 * [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
 * [HowTo save/load Project](https://github.com/frangoteam/FUXA/wiki/HowTo-save-load-Project)
-* [HowTo Dialog settings](https://github.com/frangoteam/FUXA/wiki/HowTo-Dialog-settings)
+* [HowTo configure events](https://github.com/frangoteam/FUXA/wiki/HowTo-configure-events)
 * [Settings](https://github.com/frangoteam/FUXA/wiki/Settings)
 * [Tips and Tricks](https://github.com/frangoteam/FUXA/wiki/Tips-and-Tricks)
