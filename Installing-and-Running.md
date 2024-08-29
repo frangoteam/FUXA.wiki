@@ -1,5 +1,7 @@
 FUXA is developed with NodeJS (backend) and Angular (frontend).
 
+Once you have finished one of the install processes you can access the Fuxa UI via default port 1881 and the web server IP address either localhost or the IP of the Host machine, first try localhost:1881 or host machine IP:1881
+
 **Docker Compose** (first option)
 
 Install Docker
