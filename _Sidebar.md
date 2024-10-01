@@ -13,5 +13,6 @@
 * [HowTo use same view](https://github.com/frangoteam/FUXA/wiki/HowTo-use-same-view)
 * [HowTo configure Script](https://github.com/frangoteam/FUXA/wiki/HowTo-configure-Script)
 * [HowTo configure ODBC](https://github.com/frangoteam/FUXA/wiki/HowTo-ODBC)
+* [HowTo Widgets](https://github.com/frangoteam/FUXA/wiki/HowTo-Widgets)
 * [Settings](https://github.com/frangoteam/FUXA/wiki/Settings)
 * [Tips and Tricks](https://github.com/frangoteam/FUXA/wiki/Tips-and-Tricks)
