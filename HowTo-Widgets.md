@@ -21,6 +21,9 @@ It's also very important that the variables are contained within these comments 
 let _pn_value = 50;
 //!export-end
 ```
+The variables will now be available in Fuxa in the SVG properties panel where you can bind Fuxa Tags
+ 
+
 In order to transfer data between the Widget/SVG we have 2x functions we need to use:
 
 To send values to Fuxa from the SVG
