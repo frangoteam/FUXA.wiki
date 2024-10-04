@@ -50,5 +50,5 @@ Here we wait for the function to be called in Fuxa and check for the ID we are a
 
 You can also use CSS in the SVG and full JS and access the elements/ids using standard `getElementById` and `addEventListener`
 
-For full working examples, see the examples in the widget section https://github.com/frangoteam/FUXA/tree/master/widgets 
+For full working examples, see the examples in the widget section https://github.com/frangoteam/FUXA/tree/master/server/_widgets 
  
