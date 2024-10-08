@@ -48,6 +48,34 @@ function putValue(id, value) {
 ```
 Here we wait for the function to be called in Fuxa and check for the ID we are after which is the exact variable name defined
 
+If you use `setInterval` you also need to clear the interval when you change page or enter the editor, if you do not do this the widget will become broken due to another `setInterval` being called. In our examples we check the object if it exist and use the MutationObserver
+
+```
+const checkDestroy = document.getElementById('svgIdName'); // Important must be name of the SVG!
+if (!checkDestroy) {
+  clearBlinking(); 
+  return;
+}
+```
+And the Mutation Observer 
+```
+// Set up the MutationObserver to watch for removal of the SVG element
+const observer = new MutationObserver((mutations) => {
+  mutations.forEach((mutation) => {
+    mutation.removedNodes.forEach((node) => {
+      if (node.id === 'svgIdName') { // Important must be name of the SVG!
+        clearBlinking(); 
+        observer.disconnect(); 
+      }
+    });
+  });
+});
+// Start observing the body or a parent element of the SVG
+observer.observe(document.body, { childList: true, subtree: true }); 
+```
+
+It's important you use the SVG Id `<svg id=svgIdName>` at the top of the SVG file
+
 You can also use CSS in the SVG and full JS and access the elements/ids using standard `getElementById` and `addEventListener`
 
 For full working examples, see the examples in the widget section https://github.com/frangoteam/FUXA/tree/master/server/_widgets 
