@@ -11,6 +11,7 @@ Fuxa widgets use pure SVGs with Javascript by the use of script tags
 ```
 We can transfer data between the SVG script using some simple functions and declaring the variables as global
 ```
+_pb_ = bool   parameter ( true or false )
 _pn_ = number parameter ( Int, Float, Real etc )
 _ps_ = string parameter ( must be in '' )
 _pc_ = colour parameter in hex colour code ( The Hex code must be in '' )
