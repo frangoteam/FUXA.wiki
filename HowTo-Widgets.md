@@ -13,8 +13,8 @@ We can transfer data between the SVG script using some simple functions and decl
 ```
 _pb_ = bool   parameter ( true or false )
 _pn_ = number parameter ( Int, Float, Real etc )
-_ps_ = string parameter ( must be in '' )
-_pc_ = colour parameter in hex colour code ( The Hex code must be in '' )
+_ps_ = string parameter ( string can be entered directly )
+_pc_ = color parameter in hex color code ( #00ff00ff )
 ```
 It's also very important that the variables are contained within these comments `//!export-start` and `//!export-end`
 ```
