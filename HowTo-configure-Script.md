@@ -19,3 +19,15 @@ You can test the script, to verify it makes sense to use the console.log method.
 From the GUI you can configure in **Events** the call of script.
 
 ![](images/fuxa-script2.gif)
+
+If you use intervals in a script it's important you handle them correctly. For example if you have setInterval in a script and run the test multiple times this will create a new interval each time calling the same piece of code and you will have to restart Fuxa to clear it. One method to handle this is assign an ID to the interval and do a simple check if it exist. 
+
+```
+if (typeof globalThis.myTimer === 'undefined') globalThis.myTimer = null;
+
+if (!globalThis.myTimer) globalThis.myTimer = setInterval(myTimerFunction, 1000);
+
+async function myTimerFunction() {
+  //myTimer code here every 1 sec
+}
+```
