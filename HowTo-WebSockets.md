@@ -6,7 +6,9 @@ Here is an example of bidirectional data transfer, we wrap all Fuxa tags and val
 const WebSocket = require('/usr/src/app/FUXA/server/node_modules/ws');
 let ws;  // Declare ws Web Socket globally to manage the connection
 
-// List of PLC Tags
+const WebSocketUrl = 'ws://127.0.0.1:1880'; // Url to WebSocket Server
+
+// List of PLC/FUXA Tags
 const tagNames = [
     'yourTagName1', 
     'yourTagName2', 
@@ -45,7 +47,7 @@ function sendData() {
 
 // Open WebSocket connection
 function openWebSocketConnection() {
-    ws = new WebSocket('ws://127.0.0.1:3000');
+    ws = new WebSocket(WebSocketUrl);
 
     ws.on('open', () => {
         console.log('WebSocket connection established');
@@ -80,10 +82,10 @@ function openWebSocketConnection() {
 // Start the WebSocket connection
 openWebSocketConnection();
 
-// Set interval to send data every 200ms
+// Set interval to send data every 500ms
 if (typeof globalThis.myTimer === 'undefined') globalThis.myTimer = null;
 
-if (!globalThis.myTimer) globalThis.myTimer = setInterval(myTimerFunction, 10000);
+if (!globalThis.myTimer) globalThis.myTimer = setInterval(myTimerFunction, 500);
 
 async function myTimerFunction() {
   sendData();
