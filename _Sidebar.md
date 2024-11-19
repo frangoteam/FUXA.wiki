@@ -14,5 +14,6 @@
 * [HowTo configure Script](https://github.com/frangoteam/FUXA/wiki/HowTo-configure-Script)
 * [HowTo configure ODBC](https://github.com/frangoteam/FUXA/wiki/HowTo-ODBC)
 * [HowTo Widgets](https://github.com/frangoteam/FUXA/wiki/HowTo-Widgets)
+* [HowTo WebSockets](https://github.com/frangoteam/FUXA/wiki/HowTo-WebSockets)
 * [Settings](https://github.com/frangoteam/FUXA/wiki/Settings)
 * [Tips and Tricks](https://github.com/frangoteam/FUXA/wiki/Tips-and-Tricks)
