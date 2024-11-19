@@ -1,6 +1,10 @@
-WebSocket is a great simple way to communicate with other web applications such as Node-Red. We can use the WebSocket directly in Fuxa Scripts.
+WebSocket is a great simple way to communicate with other web applications such as Node-Red. We can use WebSocket directly in Fuxa Scripts.
 
 Here is an example of bidirectional data transfer, we wrap all Fuxa tags and values into a JSON Data object with a Timestamp and Payload. We use a for loop to grab all the tag values and insert into the Payload and we also use a for loop to write tags values received from the WebSocket.
+
+The Script has to be a Server side script and set for on Startup. You have to have a already running WebSocket Server as the below code is for WebSocket Client. 
+
+It is possible to also create a WebSocket Server in the Fuxa Script if needed. The below code only covers client connection to a server. 
 
 ```
 const WebSocket = require('/usr/src/app/FUXA/server/node_modules/ws');
