@@ -37,6 +37,10 @@ Here are some connection strings for different DBs
 
 `DRIVER=MySQL;SERVER=Your_DB_IP;PORT=3306;DATABASE=testDB;SSLMODE=DISABLED`
 
+MySQL can cause connection issues due to SSLMODE, so please try with out SSLMODE in the connection string and try enabled and disabled.
+`SSLMODE=ENABLE`
+`SSLMODE=DISABLED`
+
 Replace testDB with your actual DB name
 
 Create a Server Side Script to test, you can use the test tab and console there to display the result
