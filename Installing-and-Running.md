@@ -1,8 +1,19 @@
 FUXA is developed with NodeJS (backend) and Angular (frontend).
 
+**Prebuilt Electron App** (first option)
+
+You will need to be logged into github to access the download button for Electron Action Builds, 
+click on the workflow and scroll down to Artifacts and click the download icon for you system
+
+[Electron Action Builds](https://github.com/frangoteam/FUXA/actions/workflows/electron_latest.yml)
+
+<img width="2082" height="531" alt="image" src="https://github.com/user-attachments/assets/cf0e5282-f1ef-48b3-a122-de2a2754cf19" />
+
+**Access with Web browser once installed non Electron Install**
+
 Once you have finished one of the install processes you can access the Fuxa UI via default port 1881 and the web server IP address either localhost or the IP of the Host machine, first try localhost:1881 or host machine IP:1881
 
-**Docker Compose** (first option)
+**Docker Compose** (second option)
 
 Install Docker
 ```
@@ -41,7 +52,7 @@ Start Docker Compose
 
 `sudo docker compose up -d`
 
-**Docker** (second option)
+**Docker** (third option)
 ```
 docker pull frangoteam/fuxa:latest
 docker run -d -p 1881:1881 frangoteam/fuxa:latest
@@ -50,7 +61,7 @@ Persistent storage of application data (project), daq (tags history), logs and r
 ```
 docker run -d -p 1881:1881 -v fuxa_appdata:/usr/src/app/FUXA/server/_appdata -v fuxa_db:/usr/src/app/FUXA/server/_db -v fuxa_logs:/usr/src/app/FUXA/server/_logs -v fuxa_shapes:/usr/src/app/FUXA/client/assets/lib/svgeditor/shapes -v fuxa_images:/usr/src/app/FUXA/server/_images frangoteam/fuxa:latest
 ```
-**Build Custom Docker Image from Source** (third option)
+**Build Custom Docker Image from Source** (fourth option)
 
 This will build from the latest master branch ( you can edit the docker file to change the branch )
 ```
@@ -89,7 +100,7 @@ You need to have installed [Node](https://nodejs.org/en/about/previous-releases)
 
 **WARNING** In linux with nodejs Version 18 the installation could be a challenge. If you don't intend communicate with Siemens PLCs via S7 (node-snap7 library) you can install from [NPM @frangoteam/fuxa-min](https://www.npmjs.com/package/@frangoteam/fuxa-min)
 
-**NPM** (fourth option)
+**NPM** (fifth option)
 
 Install from [NPM](https://www.npmjs.com/package/@frangoteam/fuxa)
 ```
