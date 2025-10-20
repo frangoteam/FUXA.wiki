@@ -8,6 +8,7 @@
 * [HowTo setup Alarms](https://github.com/frangoteam/FUXA/wiki/HowTo-setup-Alarms)
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
 * [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
+* [HowTo Scheduler](https://github.com/frangoteam/FUXA/wiki/HowTo-Scheduler)
 * [HowTo save/load Project](https://github.com/frangoteam/FUXA/wiki/HowTo-save-load-Project)
 * [HowTo configure events](https://github.com/frangoteam/FUXA/wiki/HowTo-configure-events)
 * [HowTo use same view](https://github.com/frangoteam/FUXA/wiki/HowTo-use-same-view)
