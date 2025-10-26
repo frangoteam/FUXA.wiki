@@ -9,6 +9,7 @@
 * [HowTo define Shapes](https://github.com/frangoteam/FUXA/wiki/HowTo-define-Shapes)
 * [HowTo animate Pipe](https://github.com/frangoteam/FUXA/wiki/HowTo-animate-Pipe)
 * [HowTo Scheduler](https://github.com/frangoteam/FUXA/wiki/HowTo-Scheduler)
+* [HowTo Node-RED](https://github.com/frangoteam/FUXA/wiki/HowTo-Node-Red)
 * [HowTo save/load Project](https://github.com/frangoteam/FUXA/wiki/HowTo-save-load-Project)
 * [HowTo configure events](https://github.com/frangoteam/FUXA/wiki/HowTo-configure-events)
 * [HowTo use same view](https://github.com/frangoteam/FUXA/wiki/HowTo-use-same-view)
