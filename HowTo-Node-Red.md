@@ -25,6 +25,20 @@ Dashboard 2 must be installed separately if needed:
 ### Configuration
 No additional configuration is required. Node-RED automatically connects to FUXA's runtime environment.
 
+### Security and Access Mode
+Node-RED access can be configured when FUXA security is enabled.
+
+**Setting**: `nodeRedAuthMode`
+
+- `secure` (default): Node-RED editor and admin APIs require authentication (JWT or API key).
+- `legacy-open`: Node-RED remains open (no auth) to preserve legacy behavior.
+
+**Notes**:
+- Changes apply after server restart.
+- If `secureEnabled=true` and `nodeRedAuthMode=secure`, external systems can access Node-RED HTTP endpoints using an API key header:
+  `x-api-key: <api-key>`
+  API keys are managed in FUXA under **Editor → Setup → API Keys**.
+
 ## Accessing Node-RED
 
 ### Node-RED Editor
@@ -53,11 +67,11 @@ Once installed, view your Node-RED dashboards:
 
 1. Open your FUXA project in the editor
 2. Add an iframe component to your view
-3. Set the URL to: `/nodered/api/dashboard`
+3. Set the URL to: `/dashboard`
 4. Configure the iframe size and properties as needed
-5. If you only want to display a single page you can adjust dashboard settings and use `/nodered/api/dashboard/page1` or the name of your page
+5. If you only want to display a single page you can adjust dashboard settings and use `/dashboard/page1` or the name of your page
 
-**Important**: Dashboard 2 must be installed before attempting to access `/nodered/api/dashboard`
+**Important**: Dashboard 2 must be installed before attempting to access `/dashboard`
 
 ## FUXA Contrib Nodes
 
@@ -183,7 +197,7 @@ The FUXA contrib package provides specialized nodes for SCADA integration, this 
       ]
     },
     {
-      "tag": "temp2", 
+      "tag": "temp2",
       "data": [
         {"timestamp": "2025-01-01T08:00:00Z", "value": 24.8},
         {"timestamp": "2025-01-01T09:00:00Z", "value": 25.2}
@@ -557,7 +571,7 @@ All nodes output errors to the debug tab. Common error patterns:
 ## Troubleshooting
 
 ### Dashboard Not Loading
-**Problem**: `/nodered/api/dashboard` shows error or blank page
+**Problem**: `/dashboard` shows error or blank page
 
 **Solution**: Install Dashboard 2
 1. Open Node-RED editor
